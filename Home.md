@@ -7,10 +7,10 @@ Target audience:
 - A parallel and crucial target are students from doctoral programs (internal or external to the School) who may benefit from any or all of the content being offered – depending on their background and research interest. An example of internal doctoral program is the [PhD in Economics](https://www.santannapisa.it/it/formazione/international-doctoral-programme-economics). An example of an external doctoral program is the [Italian National PhD in AI for Society](https://phd-ai-society.di.unipi.it/).
 
 You can click on the links below, or use the ones in the right-sidebar
-- [Applied Statistics](https://github.com/EMbeDS-education/StatsAndComputing20232024/wiki/AS)
+- [AS: Applied Statistics](https://github.com/EMbeDS-education/StatsAndComputing20232024/wiki/AS)
 - [Dynamic models for panel data](https://github.com/EMbeDS-education/StatsAndComputing20232024/wiki/DMPD)
-- [Programming, Data Analytics and AI](https://github.com/EMbeDS-education/StatsAndComputing20223024/wiki/PDAI)
-- [Statistical Learning and Large Data](https://github.com/EMbeDS-education/StatsAndComputing20232024/wiki/SLLD)
+- [PDAI: Programming, Data Analytics and AI](https://github.com/EMbeDS-education/StatsAndComputing20223024/wiki/PDAI)
+- [SLLD: Statistical Learning and Large Data](https://github.com/EMbeDS-education/StatsAndComputing20232024/wiki/SLLD)
 
 
 
