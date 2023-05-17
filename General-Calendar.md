@@ -24,7 +24,7 @@ AS: Applied Statistics. Chiara Seghieri, 20h
 
 ## __DPDM__
 
-DPDM: Dynamic panel data models. Laura Magazzini, 10h
+DPDM: Dynamic models for panel data. Laura Magazzini, 10h
 - Second semester, 10h, 2 weeks.
 
 > The precise calendar will be published when ready
