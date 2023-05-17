@@ -7,6 +7,8 @@
 ## Course-specific
 ### [AS](https://github.com/EMbeDS-education/StatsAndComputing20232024/wiki/AS)
 * [Slides, code and other material](https://github.com/EMbeDS-education/StatsAndComputing20232024/wiki/AS-Slides,-code-and-other-material)
+### [DPDM](https://github.com/EMbeDS-education/StatsAndComputing20232024/wiki/DPDM)
+* [Slides, code and other material](https://github.com/EMbeDS-education/StatsAndComputing20232024/wiki/DPDM-Slides,-code-and-other-material)
 ### [PDAI](https://github.com/EMbeDS-education/StatsAndComputing20232024/wiki/PDAI)
 * [Slides, code and other material](https://github.com/EMbeDS-education/StatsAndComputing20232024/wiki/PDAI-Slides,-code-and-other-material)
 * [Setup your machine](https://github.com/EMbeDS-education/StatsAndComputing20232024/wiki/PDAI-Setup-your-machine)
