@@ -8,8 +8,9 @@ Target audience:
 
 You can click on the links below, or use the ones in the right-sidebar
 - [Applied Statistics](https://github.com/EMbeDS-education/StatsAndComputing20232024/wiki/AS)
-- [Statistical Learning and Large Data](https://github.com/EMbeDS-education/StatsAndComputing20232024/wiki/SLLD)
+- [Dynamic models for panel data](https://github.com/EMbeDS-education/StatsAndComputing20232024/wiki/DMPD)
 - [Programming, Data Analytics and AI](https://github.com/EMbeDS-education/StatsAndComputing20223024/wiki/PDAI)
+- [Statistical Learning and Large Data](https://github.com/EMbeDS-education/StatsAndComputing20232024/wiki/SLLD)
 
 
 
