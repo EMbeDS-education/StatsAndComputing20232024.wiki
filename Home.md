@@ -1,4 +1,4 @@
-This website collects materials from three courses on _Statistics, Statistical Learning, Computing and Data Analytics_ offered at the Sant'Anna School of Advanced Studies for the academic year 2023/2024
+This website collects materials from courses on _Statistics, Statistical Learning, Computing and Data Analytics_ offered at the Sant'Anna School of Advanced Studies for the academic year 2023/2024
 
 These courses provide skills and notions critical for the research promoted by [L'EMbeDS](https://www.santannapisa.it/en/department-excellence/embeds).
 
