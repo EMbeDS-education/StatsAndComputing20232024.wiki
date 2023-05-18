@@ -22,9 +22,9 @@ AS: Applied Statistics. Chiara Seghieri, 20h
 
 > The precise calendar will be published when ready
 
-## __DMDP__
+## __DMPD__
 
-DMDP: Dynamic models for panel data. Laura Magazzini, 10h
+DMPD: Dynamic models for panel data. Laura Magazzini, 10h
 - Second semester, 10h, 2 weeks.
 
 > The precise calendar will be published when ready
